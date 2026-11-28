@@ -16,7 +16,7 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - Initial privacy policy, terms of use, and contact pages.
 - Thirteen catalogue entries: five BOKER project entries plus eight third-party Sudanese banking app listings.
 - Direct APK downloads are enabled only for release records marked verified after provenance, distribution rights, package/version, signing-certificate and SHA-256 checks. Unverified entries show a pending state and no external-store redirect.
-- The Al-Tafawuq entry links to its available Flutter source repository; source availability is not presented as an approved APK release.
+- Al-Tafawuq has a direct BOKER STORE link to a signed ARM64 pilot/debug APK hosted as a GitHub Release asset. It is not a production-signed release; debug signing keys may change between builds.
 
 ## App detail and legal pages
 - Each catalogue entry links to its own page under `apps/`.
