@@ -11,11 +11,11 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - Share actions on app detail pages.
 - PWA installation prompt where the browser supports installation.
 - Dedicated detail pages for the five BOKER-owned pilot projects.
-- Eight curated Sudanese banking apps with direct Google Play links: Bankak, Fawry SD, O-Cash, Al Baraka Bank Sudan, Hala Plus, Watani, AMIN Plus and Edikhark.
-- Third-party banking apps are linked to their Google Play listings; BOKER STORE does not re-host or modify their APK files.
+- Eight Sudanese banking app listings: Bankak, Fawry SD, O-Cash, Al Baraka Bank Sudan, Hala Plus, Watani, AMIN Plus and Edikhark. Their Google Play redirects have been removed; listings remain marked as awaiting an official distributable APK.
+- Third-party banking APKs are not hosted until the bank or authorized distributor supplies a distributable APK or written permission. No third-party APK is scraped, repackaged, or mirrored from Google Play.
 - Initial privacy policy, terms of use, and contact pages.
 - Thirteen catalogue entries: five BOKER project entries plus eight third-party Sudanese banking app listings.
-- Download buttons for BOKER-owned projects remain disabled until verified APK release files and distribution rights are supplied. Third-party banking app links open the corresponding Google Play listing.
+- Direct APK downloads are enabled only for release records marked verified after provenance, distribution rights, package/version, signing-certificate and SHA-256 checks. Unverified entries show a pending state and no external-store redirect.
 - The Al-Tafawuq entry links to its available Flutter source repository; source availability is not presented as an approved APK release.
 
 ## App detail and legal pages
@@ -30,7 +30,7 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - These documents do not create a private admin, authentication, database, storage or malware scanning.
 
 ## Important implementation boundary
-This repository currently contains a static frontend pilot. It does **not** yet include a production backend, user accounts, a secure admin console, APK hosting, malware scanning, or release-signature verification. Browser-local storage is used only for non-sensitive preferences such as favourites and recent views. It is not an account system, cloud sync, or production security boundary. A client-side password must never be treated as production security.
+This repository currently contains a static frontend pilot with a verified-download gate. It does **not** yet include a production backend, user accounts, a secure admin console, private APK hosting, malware scanning, or automated release-signature verification. Public GitHub Release assets may be used for BOKER-owned pilot APKs only after manual verification; this is not a substitute for production distribution infrastructure. Browser-local storage is used only for non-sensitive preferences such as favourites and recent views. It is not an account system, cloud sync, or production security boundary. A client-side password must never be treated as production security.
 
 ## Planned architecture
 1. Public storefront (web).
