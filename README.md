@@ -28,3 +28,15 @@ The site can be published as a static site with GitHub Pages. See [GitHub Pages 
 
 ## Ownership and distribution
 Only applications owned by BOKER or explicitly authorized for distribution may be listed for download. No download is enabled until the corresponding release is verified.
+
+## PWA pilot capabilities
+- Web app manifest and branded SVG icon.
+- Service worker caches the storefront shell for repeat/offline opening after the first successful visit.
+- Serve over HTTPS (GitHub Pages provides HTTPS) for service-worker support.
+- Offline support is limited to the static catalogue shell; it does not provide offline APK downloads or synchronize administration data.
+
+## Publish with GitHub Pages
+1. Open repository Settings → Pages.
+2. Set the build and deployment source to **GitHub Actions**.
+3. The workflow in `.github/workflows/deploy.yml` deploys the repository root after pushes to `main`.
+4. Confirm the workflow succeeds in the Actions tab before sharing the Pages URL.
