@@ -17,6 +17,12 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - Initial privacy and terms pages are under `legal/`; contact details are on `contact.html`.
 - These are pilot-stage informational pages. The privacy and terms text should receive legal review before production launch.
 
+## Administration and release governance
+- `docs/ADMIN-OPERATIONS-WORKFLOW.md` defines roles, review gates, release states and security requirements.
+- `docs/ADMIN-API-CONTRACT.md` describes a proposed backend API; it is not deployed.
+- `docs/RELEASE-MANIFEST.schema.json` defines the metadata shape for Android release candidates.
+- These documents do not create a private admin, authentication, database, storage or malware scanning.
+
 ## Important implementation boundary
 This repository currently contains a static frontend pilot. It does **not** yet include a production backend, user accounts, a secure admin console, APK hosting, malware scanning, or release-signature verification. Browser-local storage or a client-side password must never be treated as production security.
 
