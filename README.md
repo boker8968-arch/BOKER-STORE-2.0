@@ -6,7 +6,10 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 ## Current pilot scope
 - Mobile-first public storefront.
 - Arabic and English interface.
-- Search and category filters.
+- Search, category filters, and alphabetical sorting.
+- Device-local favourites and recently viewed apps.
+- Share actions on app detail pages.
+- PWA installation prompt where the browser supports installation.
 - Dedicated detail pages for the five pilot catalogue entries.
 - Initial privacy policy, terms of use, and contact pages.
 - Five initial catalogue entries (four identified BOKER projects and one reserved slot).
@@ -24,7 +27,7 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - These documents do not create a private admin, authentication, database, storage or malware scanning.
 
 ## Important implementation boundary
-This repository currently contains a static frontend pilot. It does **not** yet include a production backend, user accounts, a secure admin console, APK hosting, malware scanning, or release-signature verification. Browser-local storage or a client-side password must never be treated as production security.
+This repository currently contains a static frontend pilot. It does **not** yet include a production backend, user accounts, a secure admin console, APK hosting, malware scanning, or release-signature verification. Browser-local storage is used only for non-sensitive preferences such as favourites and recent views. It is not an account system, cloud sync, or production security boundary. A client-side password must never be treated as production security.
 
 ## Planned architecture
 1. Public storefront (web).
@@ -48,7 +51,7 @@ Only applications owned by BOKER or explicitly authorized for distribution may b
 
 ## PWA pilot capabilities
 - Web app manifest and branded SVG icon.
-- Service worker precaches the storefront, five app detail pages, legal pages, contact page, manifest and shared detail stylesheet during installation.
+- Service worker precaches the storefront, five app detail pages, legal pages, contact page, manifest, shared stylesheets and store interaction script during installation.
 - Serve over HTTPS (GitHub Pages provides HTTPS) for service-worker support.
 - Offline support covers the precached static storefront and informational pages after a successful service-worker installation; it does not provide offline APK downloads or synchronize administration data.
 
