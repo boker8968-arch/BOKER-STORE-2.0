@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://boker-store.example/schemas/release-manifest.schema.json",
+  "title": "BOKER STORE Android Release Manifest",
+  "description": "Metadata contract for an Android APK candidate or published release. This schema does not validate the APK binary or prove that a release is safe.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["app_id", "package_name", "version_name", "version_code", "platform", "artifact", "release_notes", "review_status"],
+  "properties": {
+    "app_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,62}$"},
+    "package_name": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z][A-Za-z0-9_]*)+$"},
+    "version_name": {"type": "string", "minLength": 1, "maxLength": 64},
+    "version_code": {"type": "integer", "minimum": 1},
+    "platform": {"const": "android"},
+    "min_sdk": {"type": "integer", "minimum": 1},
+    "target_sdk": {"type": "integer", "minimum": 1},
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file_name", "media_type", "size_bytes", "sha256"],
+      "properties": {
+        "file_name": {"type": "string", "pattern": "^[A-Za-z0-9._-]+\\.apk$"},
+        "media_type": {"const": "application/vnd.android.package-archive"},
+        "size_bytes": {"type": "integer", "minimum": 1},
+        "sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+        "storage_object_id": {"type": "string", "minLength": 1}
+      }
+    },
+    "signing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["certificate_sha256"],
+      "properties": {
+        "certificate_sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+        "verified_against_previous_release": {"type": "boolean"}
+      }
+    },
+    "release_notes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ar", "en"],
+      "properties": {
+        "ar": {"type": "string", "maxLength": 5000},
+        "en": {"type": "string", "maxLength": 5000}
+      }
+    },
+    "review_status": {
+      "enum": ["draft", "submitted", "under_review", "changes_requested", "approved", "published", "rejected", "suspended", "withdrawn"]
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "rights_confirmed": {"type": "boolean"},
+        "package_metadata_verified": {"type": "boolean"},
+        "sha256_verified": {"type": "boolean"},
+        "signing_certificate_verified": {"type": "boolean"},
+        "malware_scan_passed": {"type": "boolean"},
+        "human_review_passed": {"type": "boolean"}
+      }
+    },
+    "submitted_at": {"type": "string", "format": "date-time"},
+    "approved_at": {"type": "string", "format": "date-time"},
+    "published_at": {"type": "string", "format": "date-time"}
+  }
+}
