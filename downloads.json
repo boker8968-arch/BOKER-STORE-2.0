@@ -65,6 +65,18 @@
       "packageName": null,
       "signingCertificateSha256": null,
       "distributionPermission": "not_confirmed"
+    },
+    "tafawuq": {
+      "status": "verified_pilot_debug",
+      "downloadUrl": "https://github.com/boker8968-arch/AL-TAFAWUQ/releases/download/pilot-debug-2c8f9f2191f3d7af03526d39c136a56076b6af84/app-debug.apk",
+      "fileName": "app-debug.apk",
+      "contentType": "application/vnd.android.package-archive",
+      "sizeBytes": 86005974,
+      "sha256": "b59b3b5e07c4f2ab098743b0eb987fddda2fcfabacf0069dd5f38e168cac6809",
+      "architecture": "arm64-v8a",
+      "releaseTag": "pilot-debug-2c8f9f2191f3d7af03526d39c136a56076b6af84",
+      "productionRelease": false,
+      "signing": "CI debug key; may change between builds"
     }
   }
 }
