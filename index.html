@@ -37,10 +37,20 @@ en:{install:"Install store",favorites:"♡ Favourites",sortDefault:"Default orde
 };
 let lang="ar",filter="all",favoritesOnly=false,sortMode="default";try{const saved=localStorage.getItem("boker-store-language");if(saved==="ar"||saved==="en")lang=saved}catch{}const grid=document.getElementById("appGrid"),search=document.getElementById("search");
 function render(){
-const q=search.value.trim().toLowerCase();const visible=apps.filter(a=>(filter==="all"||a.category===filter)&&(!q||(a.name+" "+a.ar+" "+a.en).toLowerCase().includes(q)));
-if(!visible.length){grid.innerHTML='<div class="empty">'+(lang==="ar"?"لا توجد نتائج مطابقة. جرّب كلمة أخرى.":"No matching apps. Try another search.")+'</div>';return}
-grid.innerHTML=visible.map(a=>'<article class="app"><div class="app-top"><div class="app-icon">'+a.icon+'</div><span class="status">'+words[lang].soon+'</span></div><h3>'+a.name+'</h3><p>'+(lang==="ar"?a.ar:a.en)+'</p><div class="app-foot"><span>'+(a.category==="education"?words[lang].education:a.category==="finance"?words[lang].finance:a.category==="games"?words[lang].games:"BOKER")+'</span><a class="details" href="./apps/'+a.page+'" style="text-decoration:none">'+words[lang].details+' ←</a></div></article>').join("");
-
+const q=search.value.trim().toLowerCase();
+let visible=apps.filter(a=>(filter==="all"||a.category===filter)&&(!q||(a.name+" "+a.ar+" "+a.en).toLowerCase().includes(q))&&(!favoritesOnly||window.BokerStore.isFavorite(a.id)));
+if(sortMode==="name")visible.sort((a,b)=>a.name.localeCompare(b.name,lang));
+if(!visible.length){grid.innerHTML='<div class="empty">'+(lang==="ar"?"لا توجد نتائج مطابقة. جرّب كلمة أخرى.":"No matching apps. Try another search.")+'</div>';renderRecent();return}
+grid.innerHTML=visible.map(a=>'<article class="app"><div class="app-top"><div class="app-icon">'+a.icon+'</div><span class="status">'+words[lang].soon+'</span></div><h3>'+a.name+'</h3><p>'+(lang==="ar"?a.ar:a.en)+'</p><div class="app-foot"><span>'+(a.category==="education"?words[lang].education:a.category==="finance"?words[lang].finance:a.category==="games"?words[lang].games:"BOKER")+'</span><div class="app-actions"><button class="favorite-btn" type="button" data-favorite="'+a.id+'" aria-label="'+(lang==="ar"?"إضافة للمفضلة":"Add to favourites")+'" aria-pressed="'+window.BokerStore.isFavorite(a.id)+'">♥</button><a class="details" href="./apps/'+a.page+'" style="text-decoration:none">'+words[lang].details+' ←</a></div></div></article>').join("");
+grid.querySelectorAll("[data-favorite]").forEach(button=>button.addEventListener("click",()=>{window.BokerStore.toggleFavorite(button.dataset.favorite);render()}));
+renderRecent();
+}
+function renderRecent(){
+const ids=window.BokerStore.getRecent();
+const items=ids.map(id=>apps.find(a=>a.id===id)).filter(Boolean);
+const section=document.getElementById("recentSection");
+section.hidden=!items.length;
+document.getElementById("recentList").innerHTML=items.map(a=>'<a class="recent-chip" href="./apps/'+a.page+'"><b>'+a.icon+'</b><span>'+a.name+'</span></a>').join("");
 }
 function applyLanguage(){document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(words[lang][k])el.innerHTML=words[lang][k]});document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>el.placeholder=words[lang][el.dataset.i18nPlaceholder]);document.getElementById("langBtn").textContent=lang==="ar"?"EN":"عربي";document.getElementById("favoritesOnly").textContent=words[lang].favorites;document.getElementById("sortApps").setAttribute("aria-label",lang==="ar"?"ترتيب التطبيقات":"Sort apps");search.setAttribute("aria-label",words[lang].search);document.querySelectorAll("[data-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===filter)));render()}
 document.getElementById("langBtn").addEventListener("click",()=>{lang=lang==="ar"?"en":"ar";try{localStorage.setItem("boker-store-language",lang)}catch{}applyLanguage()});
