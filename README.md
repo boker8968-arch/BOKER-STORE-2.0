@@ -7,8 +7,15 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - Mobile-first public storefront.
 - Arabic and English interface.
 - Search and category filters.
+- Dedicated detail pages for the five pilot catalogue entries.
+- Initial privacy policy, terms of use, and contact pages.
 - Five initial catalogue entries (four identified BOKER projects and one reserved slot).
 - Download links intentionally remain disabled until verified APK release files and distribution rights are supplied.
+
+## App detail and legal pages
+- Each catalogue entry links to its own page under `apps/`.
+- Initial privacy and terms pages are under `legal/`; contact details are on `contact.html`.
+- These are pilot-stage informational pages. The privacy and terms text should receive legal review before production launch.
 
 ## Important implementation boundary
 This repository currently contains a static frontend pilot. It does **not** yet include a production backend, user accounts, a secure admin console, APK hosting, malware scanning, or release-signature verification. Browser-local storage or a client-side password must never be treated as production security.
