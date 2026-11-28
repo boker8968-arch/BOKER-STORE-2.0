@@ -44,9 +44,9 @@ Only applications owned by BOKER or explicitly authorized for distribution may b
 
 ## PWA pilot capabilities
 - Web app manifest and branded SVG icon.
-- Service worker caches the storefront shell for repeat/offline opening after the first successful visit.
+- Service worker precaches the storefront, five app detail pages, legal pages, contact page, manifest and shared detail stylesheet during installation.
 - Serve over HTTPS (GitHub Pages provides HTTPS) for service-worker support.
-- Offline support is limited to the static catalogue shell; it does not provide offline APK downloads or synchronize administration data.
+- Offline support covers the precached static storefront and informational pages after a successful service-worker installation; it does not provide offline APK downloads or synchronize administration data.
 
 ## Publish with GitHub Pages
 1. Open repository Settings → Pages.
