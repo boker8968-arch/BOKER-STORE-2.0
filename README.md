@@ -36,6 +36,10 @@ This repository currently contains a static frontend pilot. It does **not** yet 
 ## Preview locally
 Open `index.html` in a modern browser. No build step or external library is required.
 
+## Automated validation
+- `scripts/validate-site.mjs` checks local HTML references, the PWA manifest, service-worker precache assets, and the five pilot catalogue pages.
+- `.github/workflows/validate.yml` runs these checks on pushes and pull requests to `main`.
+
 ## Hosting
 The site can be published as a static site with GitHub Pages. See [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
 
