@@ -23,9 +23,9 @@ walk(root);
 for (const file of htmlFiles) {
   const source = fs.readFileSync(file, "utf8");
   const relative = path.relative(root, file);
-  if (!/<html\\b/i.test(source)) fail(`${relative}: missing html element`);
-  if (!/<meta\\s+charset=/i.test(source)) fail(`${relative}: missing charset declaration`);
-  const attrPattern = /\\b(?:href|src)=["']([^"']+)["']/gi;
+  if (!/<html\b/i.test(source)) fail(`${relative}: missing html element`);
+  if (!/<meta\s+charset=/i.test(source)) fail(`${relative}: missing charset declaration`);
+  const attrPattern = /\b(?:href|src)=["']([^"']+)["']/gi;
   for (const match of source.matchAll(attrPattern)) {
     const value = match[1].trim();
     if (!value || value.startsWith("#") || /^(?:https?:|mailto:|tel:|data:|javascript:)/i.test(value)) continue;
@@ -54,7 +54,7 @@ if (!fs.existsSync(swPath)) {
   fail("sw.js: service worker file is missing");
 } else {
   const sw = fs.readFileSync(swPath, "utf8");
-  const block = sw.match(/const\\s+CORE_ASSETS\\s*=\\s*\\[([\\s\\S]*?)\\];/);
+  const block = sw.match(/const\s+CORE_ASSETS\s*=\s*\[([\s\S]*?)\];/);
   if (!block) {
     fail("sw.js: CORE_ASSETS list was not found");
   } else {
