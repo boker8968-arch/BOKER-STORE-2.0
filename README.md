@@ -10,10 +10,12 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - Device-local favourites and recently viewed apps.
 - Share actions on app detail pages.
 - PWA installation prompt where the browser supports installation.
-- Dedicated detail pages for the five pilot catalogue entries.
+- Dedicated detail pages for the five BOKER-owned pilot projects.
+- Eight curated Sudanese banking apps with direct Google Play links: Bankak, Fawry SD, O-Cash, Al Baraka Bank Sudan, Hala Plus, Watani, AMIN Plus and Edikhark.
+- Third-party banking apps are linked to their Google Play listings; BOKER STORE does not re-host or modify their APK files.
 - Initial privacy policy, terms of use, and contact pages.
-- Five initial catalogue entries (four identified BOKER projects and one reserved slot).
-- Download links intentionally remain disabled until verified APK release files and distribution rights are supplied.
+- Thirteen catalogue entries: five BOKER project entries plus eight third-party Sudanese banking app listings.
+- Download buttons for BOKER-owned projects remain disabled until verified APK release files and distribution rights are supplied. Third-party banking app links open the corresponding Google Play listing.
 - The Al-Tafawuq entry links to its available Flutter source repository; source availability is not presented as an approved APK release.
 
 ## App detail and legal pages
@@ -41,7 +43,7 @@ This repository currently contains a static frontend pilot. It does **not** yet 
 Open `index.html` in a modern browser. No build step or external library is required.
 
 ## Automated validation
-- `scripts/validate-site.mjs` checks local HTML references, the PWA manifest, service-worker precache assets, and the five pilot catalogue pages.
+- `scripts/validate-site.mjs` checks local HTML references, the PWA manifest, service-worker precache assets, and the five BOKER project detail pages.
 - `.github/workflows/validate.yml` runs these checks on pushes and pull requests to `main`.
 
 ## Hosting
@@ -52,7 +54,7 @@ Only applications owned by BOKER or explicitly authorized for distribution may b
 
 ## PWA pilot capabilities
 - Web app manifest and branded SVG icon.
-- Service worker precaches the storefront, five app detail pages, legal pages, contact page, manifest, shared stylesheets and store interaction script during installation.
+- Service worker precaches the storefront, five BOKER app detail pages, legal pages, contact page, manifest, shared stylesheets and store interaction script during installation.
 - Serve over HTTPS (GitHub Pages provides HTTPS) for service-worker support.
 - Offline support covers the precached static storefront and informational pages after a successful service-worker installation; it does not provide offline APK downloads or synchronize administration data.
 
