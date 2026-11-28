@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "BOKER STORE",
+  "short_name": "BOKER STORE",
+  "description": "Discover BOKER apps and digital projects.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071b17",
+  "theme_color": "#071b17",
+  "categories": ["shopping", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/boker-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
