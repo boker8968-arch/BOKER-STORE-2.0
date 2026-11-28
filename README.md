@@ -14,6 +14,7 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - Initial privacy policy, terms of use, and contact pages.
 - Five initial catalogue entries (four identified BOKER projects and one reserved slot).
 - Download links intentionally remain disabled until verified APK release files and distribution rights are supplied.
+- The Al-Tafawuq entry links to its available Flutter source repository; source availability is not presented as an approved APK release.
 
 ## App detail and legal pages
 - Each catalogue entry links to its own page under `apps/`.
