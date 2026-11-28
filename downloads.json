@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "policy": "Only publish APKs when ownership or explicit distribution permission, package identity, signing certificate, SHA-256, and malware/integrity review are verified.",
+  "apps": {
+    "bankak": {
+      "status": "pending_official_apk",
+      "downloadUrl": null,
+      "sha256": null,
+      "packageName": null,
+      "signingCertificateSha256": null,
+      "distributionPermission": "not_confirmed"
+    },
+    "fawry": {
+      "status": "pending_official_apk",
+      "downloadUrl": null,
+      "sha256": null,
+      "packageName": null,
+      "signingCertificateSha256": null,
+      "distributionPermission": "not_confirmed"
+    },
+    "ocash": {
+      "status": "pending_official_apk",
+      "downloadUrl": null,
+      "sha256": null,
+      "packageName": null,
+      "signingCertificateSha256": null,
+      "distributionPermission": "not_confirmed"
+    },
+    "albaraka": {
+      "status": "pending_official_apk",
+      "downloadUrl": null,
+      "sha256": null,
+      "packageName": null,
+      "signingCertificateSha256": null,
+      "distributionPermission": "not_confirmed"
+    },
+    "halaplus": {
+      "status": "pending_official_apk",
+      "downloadUrl": null,
+      "sha256": null,
+      "packageName": null,
+      "signingCertificateSha256": null,
+      "distributionPermission": "not_confirmed"
+    },
+    "watani": {
+      "status": "pending_official_apk",
+      "downloadUrl": null,
+      "sha256": null,
+      "packageName": null,
+      "signingCertificateSha256": null,
+      "distributionPermission": "not_confirmed"
+    },
+    "aminplus": {
+      "status": "pending_official_apk",
+      "downloadUrl": null,
+      "sha256": null,
+      "packageName": null,
+      "signingCertificateSha256": null,
+      "distributionPermission": "not_confirmed"
+    },
+    "edikhark": {
+      "status": "pending_official_apk",
+      "downloadUrl": null,
+      "sha256": null,
+      "packageName": null,
+      "signingCertificateSha256": null,
+      "distributionPermission": "not_confirmed"
+    }
+  }
+}
