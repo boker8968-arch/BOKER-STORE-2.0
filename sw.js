@@ -1,10 +1,12 @@
-const CACHE_NAME = "boker-store-pilot-v2";
+const CACHE_NAME = "boker-store-pilot-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./assets/boker-mark.svg",
   "./assets/detail.css",
+  "./assets/store.css",
+  "./assets/store.js",
   "./apps/boker-cash.html",
   "./apps/platform-al-tafawuq.html",
   "./apps/ffb-33-academic-hub.html",
