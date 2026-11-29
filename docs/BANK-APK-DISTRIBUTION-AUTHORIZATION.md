@@ -30,3 +30,46 @@ Banking APKs are high-risk software. Never use APK aggregator/mirror sites, neve
 
 ## Outreach status
 No email has been sent as part of this repository change. The contact details above are a preparation list and should be verified against the bank's current official contact directory before sending.
+
+## Ready-to-send Arabic request
+
+**الموضوع: طلب تزويدنا بملف APK رسمي والتصريح بتوزيعه عبر BOKER STORE**
+
+السادة / إدارة البنك المحترمين،
+
+تحية طيبة،
+
+نحن قسم تقنية المعلومات – BOKER PHARMA، نعمل على تطوير **BOKER STORE**، وهو متجر تطبيقات سوداني يهدف إلى إتاحة التطبيقات للمستخدمين عبر تنزيل مباشر وموثوق.
+
+نرجو التكرم بإفادتنا بإمكانية اعتماد BOKER STORE قناة توزيع إضافية لتطبيقكم المصرفي على Android، وتزويدنا بالآتي:
+
+1. ملف APK الرسمي الحالي من مصدر تابع للبنك أو المطور المعتمد.
+2. موافقة مكتوبة وصريحة تسمح لـ BOKER STORE باستضافة الملف وإتاحته للتنزيل العام المباشر، بما في ذلك تحديثاته اللاحقة.
+3. اسم الحزمة، رقم واسم الإصدار، المعماريات المدعومة، الحد الأدنى لإصدار Android، وبصمة شهادة التوقيع SHA-256.
+4. آلية إخطارنا بالتحديثات أو إيقاف إصدار عند وجود ثغرة أو مشكلة أمنية.
+5. إرشادات استخدام اسم البنك وشعاره وأيقونة التطبيق ووصفه داخل المتجر.
+
+نؤكد أننا لن ننشر أي ملف قبل استلام موافقتكم والتحقق من مصدره وتوقيعه وسلامته. وإذا كانت سياسة البنك تشترط حصر التنزيل في متاجر محددة، نرجو توضيح ذلك حتى نلتزم بتوجيهاتكم.
+
+وتفضلوا بقبول فائق الاحترام،
+
+**BOKER PHARMA – قسم تقنية المعلومات**
+الهاتف: +249124334447
+البريد: mohanned.shams.aldin@gmail.com
+
+## English request
+
+**Subject: Request for an Official Android APK and Written Redistribution Authorization — BOKER STORE**
+
+Dear Digital Banking / IT Team,
+
+BOKER PHARMA – IT Department is developing BOKER STORE, a Sudanese application marketplace that provides trusted direct downloads to users.
+
+We request your approval to list and distribute your Android banking application through BOKER STORE. If approved, please provide: (1) the current official APK from a bank-controlled or authorized developer source; (2) explicit written permission for BOKER STORE to host and publicly distribute the APK and subsequent updates; (3) package name, version code/name, supported ABIs, minimum Android version and signing-certificate SHA-256; (4) a process for security notices, updates and emergency takedowns; and (5) applicable brand and icon usage guidelines.
+
+We will not publish any binary before receiving authorization and verifying its provenance, signature and integrity. If your policy requires distribution exclusively through designated app stores, please confirm this restriction.
+
+Sincerely,
+**BOKER PHARMA – IT Department**
+Phone: +249124334447
+Email: mohanned.shams.aldin@gmail.com
