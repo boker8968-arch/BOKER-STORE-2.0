@@ -11,12 +11,17 @@
       "distributionPermission": "not_confirmed"
     },
     "fawry": {
-      "status": "pending_official_apk",
-      "downloadUrl": null,
+      "status": "official_bank_hosted_apk_link",
+      "downloadUrl": "https://fib-sd.com/download/fawry",
+      "sourceUrl": "https://fib-sd.com/ar?bg=downloads",
+      "sourceOwner": "Faisal Islamic Bank",
+      "sourceVerified": true,
+      "packageName": "com.modefin.fib.ui",
       "sha256": null,
-      "packageName": null,
+      "fileSizeBytes": null,
       "signingCertificateSha256": null,
-      "distributionPermission": "not_confirmed"
+      "redistributionPermission": "not_confirmed",
+      "deliveryNote": "The APK is served directly by the bank website; it is not mirrored or hosted by BOKER STORE."
     },
     "ocash": {
       "status": "pending_official_apk",
