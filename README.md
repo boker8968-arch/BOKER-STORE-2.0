@@ -63,3 +63,6 @@ Only applications owned by BOKER or explicitly authorized for distribution may b
 2. Set the build and deployment source to **GitHub Actions**.
 3. The workflow in `.github/workflows/deploy.yml` deploys the repository root after pushes to `main`.
 4. Confirm the workflow succeeds in the Actions tab before sharing the Pages URL.
+
+
+Direct-download pilot note: Fawry SD is linked to the APK endpoint published on Faisal Islamic Bank's official website (`https://fib-sd.com/download/fawry`). The file is delivered by the bank's host; BOKER STORE does not mirror it. File hash/signature metadata remain unverified because the endpoint did not permit automated retrieval during this update.
