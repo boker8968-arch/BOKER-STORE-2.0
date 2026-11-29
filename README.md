@@ -66,3 +66,8 @@ Only applications owned by BOKER or explicitly authorized for distribution may b
 
 
 Direct-download pilot note: Fawry SD is linked to the APK endpoint published on Faisal Islamic Bank's official website (`https://fib-sd.com/download/fawry`). The file is delivered by the bank's host; BOKER STORE does not mirror it. File hash/signature metadata remain unverified because the endpoint did not permit automated retrieval during this update.
+
+
+## Third-party bank APK distribution
+- Bank APK onboarding and permission tracking is documented in `docs/BANK-APK-DISTRIBUTION-AUTHORIZATION.md`.
+- Bank entries remain non-downloadable until official provenance, explicit written redistribution permission, signing identity, SHA-256 and security review are recorded in `downloads.json`.
