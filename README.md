@@ -11,7 +11,7 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - Share actions on app detail pages.
 - PWA installation prompt where the browser supports installation.
 - Dedicated detail pages for the five BOKER-owned pilot projects.
-- Eight Sudanese banking app listings: Bankak, Fawry SD, O-Cash, Al Baraka Bank Sudan, Hala Plus, Watani, AMIN Plus and Edikhark. Their Google Play redirects have been removed; listings remain marked as awaiting an official distributable APK.
+- Sudanese banking app listings: Bankak, Fawry SD, O-Cash, Al Baraka Bank Sudan, Hala Plus, Watani, AMIN Plus and Edikhark. Google Play redirects are removed. Fawry has a direct APK endpoint on Faisal Islamic Bank’s official website; it is served by the bank and is not mirrored by BOKER STORE. Other bank apps remain pending official distributable files.
 - Third-party banking APKs are not hosted until the bank or authorized distributor supplies a distributable APK or written permission. No third-party APK is scraped, repackaged, or mirrored from Google Play.
 - Initial privacy policy, terms of use, and contact pages.
 - Thirteen catalogue entries: five BOKER project entries plus eight third-party Sudanese banking app listings.
