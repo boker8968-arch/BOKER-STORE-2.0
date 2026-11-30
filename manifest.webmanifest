@@ -8,12 +8,12 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#071b17",
-  "theme_color": "#071b17",
+  "background_color": "#061d18",
+  "theme_color": "#061d18",
   "categories": ["shopping", "utilities"],
   "icons": [
     {
-      "src": "./assets/boker-mark.svg",
+      "src": "./assets/boker-store-mark.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
