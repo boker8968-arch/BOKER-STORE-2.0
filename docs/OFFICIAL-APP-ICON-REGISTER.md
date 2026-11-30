@@ -52,3 +52,28 @@ Until the official icon is verified, the storefront displays a neutral “Offici
 ## Publication gate
 
 Do not change a row to verified until the exact asset, its official source, and usage conditions are recorded here. If an icon cannot be confirmed, retain the neutral placeholder and request the original icon from the developer or authorized publisher.
+
+
+## Social and messaging app icon intake
+
+These entries are linked to official developer pages or official Google Play listings in the catalogue. Their icons remain neutral placeholders until the original developer-approved app icon is obtained and its provenance and use conditions are recorded.
+
+| Application | Official icon asset | Status |
+|---|---|---|
+| WhatsApp Messenger | Not yet captured from verified developer asset | Pending |
+| Telegram | Not yet captured from verified developer asset | Pending |
+| Facebook | Not yet captured from verified developer asset | Pending |
+| Messenger | Not yet captured from verified developer asset | Pending |
+| Instagram | Not yet captured from verified developer asset | Pending |
+| Threads | Not yet captured from verified developer asset | Pending |
+| X | Not yet captured from verified developer asset | Pending |
+| TikTok | Not yet captured from verified developer asset | Pending |
+| Snapchat | Not yet captured from verified developer asset | Pending |
+| Discord | Not yet captured from verified developer asset | Pending |
+| LinkedIn | Not yet captured from verified developer asset | Pending |
+| Pinterest | Not yet captured from verified developer asset | Pending |
+| Reddit | Not yet captured from verified developer asset | Pending |
+| Viber | Not yet captured from verified developer asset | Pending |
+| LINE | Not yet captured from verified developer asset | Pending |
+| Twitch | Not yet captured from verified developer asset | Pending |
+| WhatsApp Business | Not yet captured from verified developer asset | Pending |
