@@ -6,15 +6,16 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 ## Current pilot scope
 - Mobile-first public storefront.
 - Arabic and English interface.
-- Search, category filters, and alphabetical sorting.
+- Search, category filters (including social networking), alphabetical sorting, and one-tap filter reset.
 - Device-local favourites and recently viewed apps.
 - Share actions on app detail pages.
 - PWA installation prompt where the browser supports installation.
 - Dedicated detail pages for the five BOKER-owned pilot projects.
 - Sudanese banking app listings: Bankak, Fawry SD, O-Cash, Al Baraka Bank Sudan, Hala Plus, Watani, AMIN Plus and Edikhark. Google Play redirects are removed. Fawry links to Faisal Islamic Bank’s official service page; the direct APK target has not yet been verified. All third-party bank APK downloads remain disabled pending official artifact verification and written redistribution permission.
+- Social and messaging apps link to official developer download pages or their official Google Play listings; BOKER STORE does not rehost these APKs. Official app icons remain pending until the original assets and provenance are recorded.
 - Third-party banking APKs are not hosted until the bank or authorized distributor supplies a distributable APK or written permission. No third-party APK is scraped, repackaged, or mirrored from Google Play.
 - Initial privacy policy, terms of use, and contact pages.
-- Thirteen catalogue entries: five BOKER project entries plus eight third-party Sudanese banking app listings.
+- Thirty-six catalogue entries: five BOKER project entries, ten open-source apps, eight Sudanese banking app listings, and thirteen social-networking and messaging apps.
 - Direct APK downloads are enabled only for release records marked verified after provenance, distribution rights, package/version, signing-certificate and SHA-256 checks. Unverified entries show a pending state and no external-store redirect.
 - Al-Tafawuq has a direct BOKER STORE link to a signed ARM64 pilot/debug APK hosted as a GitHub Release asset. It is not a production-signed release; debug signing keys may change between builds.
 
