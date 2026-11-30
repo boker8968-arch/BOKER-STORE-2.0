@@ -1,4 +1,4 @@
-const CACHE_NAME = "boker-store-pilot-v6";
+const CACHE_NAME = "boker-store-pilot-v7";
 const CORE_ASSETS = [
   "./",
   "./index.html",
