@@ -11,7 +11,7 @@ Pilot Edition · Arabic / English · Android + Web + Admin roadmap
 - Share actions on app detail pages.
 - PWA installation prompt where the browser supports installation.
 - Dedicated detail pages for the five BOKER-owned pilot projects.
-- Sudanese banking app listings: Bankak, Fawry SD, O-Cash, Al Baraka Bank Sudan, Hala Plus, Watani, AMIN Plus and Edikhark. Google Play redirects are removed. Fawry has a direct APK endpoint on Faisal Islamic Bank’s official website; it is served by the bank and is not mirrored by BOKER STORE. Other bank apps remain pending official distributable files.
+- Sudanese banking app listings: Bankak, Fawry SD, O-Cash, Al Baraka Bank Sudan, Hala Plus, Watani, AMIN Plus and Edikhark. Google Play redirects are removed. Fawry links to Faisal Islamic Bank’s official service page; the direct APK target has not yet been verified. All third-party bank APK downloads remain disabled pending official artifact verification and written redistribution permission.
 - Third-party banking APKs are not hosted until the bank or authorized distributor supplies a distributable APK or written permission. No third-party APK is scraped, repackaged, or mirrored from Google Play.
 - Initial privacy policy, terms of use, and contact pages.
 - Thirteen catalogue entries: five BOKER project entries plus eight third-party Sudanese banking app listings.
@@ -65,7 +65,7 @@ Only applications owned by BOKER or explicitly authorized for distribution may b
 4. Confirm the workflow succeeds in the Actions tab before sharing the Pages URL.
 
 
-Direct-download pilot note: Fawry SD is linked to the APK endpoint published on Faisal Islamic Bank's official website (`https://fib-sd.com/download/fawry`). The file is delivered by the bank's host; BOKER STORE does not mirror it. File hash/signature metadata remain unverified because the endpoint did not permit automated retrieval during this update.
+Fawry SD catalogue note: BOKER STORE currently links only to the bank's official service information page (`https://fib-sd.com/ar/services/23`). The exact APK asset URL, artifact identity, signing certificate and redistribution permission have not been verified. Therefore, the catalogue does not offer a direct APK download for Fawry.
 
 
 ## Third-party bank APK distribution
