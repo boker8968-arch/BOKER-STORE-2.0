@@ -31,6 +31,19 @@ Record the exact asset path or URL, source repository/release, retrieval date, a
 | PPSSPP | Official asset not yet captured and provenance-logged | Pending |
 | Luanti | Official asset not yet captured and provenance-logged | Pending |
 | Sudanese banking apps in the catalogue | Awaiting official bank-supplied or independently verified application assets | Pending |
+| WhatsApp Messenger | Official icon asset not yet captured and provenance-logged | Pending |
+| Telegram | Official icon asset not yet captured and provenance-logged | Pending |
+| Facebook | Official icon asset not yet captured and provenance-logged | Pending |
+| Messenger | Official icon asset not yet captured and provenance-logged | Pending |
+| Instagram | Official icon asset not yet captured and provenance-logged | Pending |
+| TikTok | Official icon asset not yet captured and provenance-logged | Pending |
+| Snapchat | Official icon asset not yet captured and provenance-logged | Pending |
+| X | Official icon asset not yet captured and provenance-logged | Pending |
+| LinkedIn | Official icon asset not yet captured and provenance-logged | Pending |
+| Threads | Official icon asset not yet captured and provenance-logged | Pending |
+| Discord | Official icon asset not yet captured and provenance-logged | Pending |
+| Reddit | Official icon asset not yet captured and provenance-logged | Pending |
+| Pinterest | Official icon asset not yet captured and provenance-logged | Pending |
 
 ## UI fallback
 
