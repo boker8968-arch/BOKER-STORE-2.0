@@ -5,3 +5,7 @@
 
 /* Official app artwork policy: never imitate developer marks. */
 .app-icon-pending,.spotlight-icon-pending{background:linear-gradient(145deg,#183a30,#0d241d)!important;border:1px dashed #d6b45f66!important;color:#d8c99e!important;box-shadow:none!important;padding:5px;text-align:center;font-size:9px!important;font-weight:600;line-height:1.35}.app-icon-pending span,.spotlight-icon-pending small{display:block;max-width:100%;font-size:9px;line-height:1.35}.recent-icon-pending{display:inline-block;width:20px;height:20px;border:1px dashed #d6b45f66;border-radius:6px;background:#183a30;flex:0 0 20px}
+
+/* Search feedback and one-tap reset */
+.results-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:28px;margin:-9px 0 13px;color:var(--muted);font-size:11px}.reset-filters{border:1px solid #d6b45f66;background:#102d24;color:#f4dfa0;border-radius:10px;padding:7px 11px;font:inherit;font-size:11px;cursor:pointer}.reset-filters[hidden]{display:none}.reset-filters:hover{background:#1b4937}.reset-filters:focus-visible{outline:2px solid #f4dfa0;outline-offset:3px}
+@media(max-width:480px){.results-meta{margin-top:-4px}}
